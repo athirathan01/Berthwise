@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>BerthWise</title>
+  <style>
+    * { box-sizing: border-box; font-family: Inter, -apple-system, "Segoe UI", Roboto, sans-serif; }
+    body { margin: 0; width: 320px; color: #1D1D1D; font-size: 14px; background: #FDFDFD; }
+    header { display: flex; align-items: center; gap: 12px; padding: 16px; border-bottom: 1px solid #E7E7EC; }
+    header img { width: 36px; height: 36px; border-radius: 10px; }
+    header b { font-size: 16px; display: block; } header small { color: rgba(29,29,29,.64); font-size: 12px; }
+    ol { list-style: none; margin: 0; padding: 14px 16px 16px; counter-reset: s; }
+    li { counter-increment: s; display: flex; gap: 10px; margin: 0 0 12px; line-height: 1.45; }
+    li::before { content: counter(s); flex: 0 0 22px; height: 22px; border-radius: 50%; background: #FDEDEE; color: #D63941; font-weight: 700; font-size: 12px; display: grid; place-items: center; }
+    .foot { padding: 0 16px 14px; font-size: 11px; color: rgba(29,29,29,.64); }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="icons/icon48.png" alt="">
+    <div><b>BerthWise</b><small>Find the exact seat you want</small></div>
+  </header>
+  <ol>
+    <li>Search your route on redBus or AbhiBus.</li>
+    <li>Click the red <b>Find my seat</b> button at the bottom-left of the page.</li>
+    <li>Pick your seat, timing and budget, then tap <b>Check buses</b>.</li>
+    <li>Use <b>View bus</b> to jump to it, or <b>Share</b> to send it.</li>
+  </ol>
+  <div class="foot">Independent extension. Not affiliated with redBus or AbhiBus.</div>
+</body>
+</html>
